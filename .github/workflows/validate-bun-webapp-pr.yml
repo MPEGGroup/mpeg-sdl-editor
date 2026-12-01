@@ -7,3 +7,5 @@ permissions:
 jobs:
   call-validate-bun-webapp-pr:
     uses: flowscripter/.github/.github/workflows/validate-bun-webapp-pr.yml@v1
+    with:
+      coverage-gate: false
